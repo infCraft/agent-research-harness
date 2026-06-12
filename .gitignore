@@ -1,0 +1,4 @@
+# PDF 体积大，默认不入 git；如需同步可删除下面这行
+papers/pdf/*.pdf
+/tmp/
+.DS_Store
